@@ -1,0 +1,26 @@
+/* Import Design System */
+@import './styles/variables.css';
+@import './styles/global.css';
+
+/* Toast Notifications */
+.Toastify__toast {
+  border-radius: var(--radius-xl) !important;
+  box-shadow: var(--shadow-xl) !important;
+  font-family: var(--font-primary) !important;
+}
+
+.Toastify__toast--success {
+  background: var(--success) !important;
+}
+
+.Toastify__toast--error {
+  background: var(--error) !important;
+}
+
+.Toastify__toast--info {
+  background: var(--info) !important;
+}
+
+.Toastify__toast--warning {
+  background: var(--warning) !important;
+}
